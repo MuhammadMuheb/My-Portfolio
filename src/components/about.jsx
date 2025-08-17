@@ -32,11 +32,11 @@ const About = () => {
 
             {/* Skill Bar */}
             {[
-              { name: 'HTML5 & Semantic Markup', percent: 95 },
-              { name: 'CSS3, Tailwind CSS & Bootstrap', percent: 90 },
-              { name: 'JavaScript & ES6+', percent: 85 },
-              { name: 'React.js', percent: 80 },
-              { name: 'Responsive Design', percent: 85 },
+              { name: 'HTML5 & Semantic Markup', percent: 80 },
+              { name: 'CSS3, Tailwind CSS & Bootstrap', percent: 85 },
+              { name: 'JavaScript & ES6+', percent: 70 },
+              { name: 'React.js', percent: 60 },
+              { name: 'Responsive Design', percent: 80 },
             ].map((skill, idx) => (
               <div className="mb-6" key={idx}>
                 <div className="flex justify-between mb-2">

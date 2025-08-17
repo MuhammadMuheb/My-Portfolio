@@ -1,31 +1,8 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import { Linkedin, Github, Twitter, Instagram } from 'lucide-react';
 import Img from '../images/ZAB_4540_optimized_1000.jpg';
 
 const Hero = () => {
-  const typingRef = useRef(null);
-
-  useEffect(() => {
-    const text = "Transforming your vision into engaging and elegant web experiences.";
-    let index = 0;
-
-    const typeText = () => {
-      if (typingRef.current) {
-        if (index < text.length) {
-          typingRef.current.textContent = text.slice(0, index + 1);
-          index++;
-          setTimeout(typeText, 100);
-        } else {
-          setTimeout(() => {
-            index = 0;
-            typeText();
-          }, 3000);
-        }
-      }
-    };
-
-    typeText();
-  }, []);
 
   return (
     <section id="home" className="hero-bg min-h-screen flex items-center pt-16">
@@ -51,28 +28,23 @@ const Hero = () => {
           <h2 className="text-xl md:text-2xl text-blue-600 font-medium mb-4">
             Front-End Web Developer
           </h2>
-          <p
-            ref={typingRef}
-            className=" text-lg md:text-xl text-gray-600 mb-8 min-h-[rem]"
-          >
-            {/* Typewriter effect will be shown here */}
-          </p>
+          
 
           {/* Buttons */}
-<div className="flex flex-col sm:flex-row gap-3 w-full justify-center md:justify-start px-2">
-  <a
-    href="#services"
-    className="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-full font-medium transition-all duration-300 hover:bg-blue-700 text-center "
-  >
-    View My Work
-  </a>
-  <a
-    href="#contact"
-    className="w-full sm:w-auto border border-blue-600 text-blue-600 px-8 py-4 rounded-full font-medium transition-all duration-300 hover:bg-blue-600 hover:text-white text-center"
-  >
-    Contact Me
-  </a>
-</div>
+          <div className="flex flex-col sm:flex-row gap-3 w-full justify-center md:justify-start px-2">
+            <a
+              href="#services"
+              className="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-full font-medium transition-all duration-300 hover:bg-blue-700 text-center "
+            >
+              View My Work
+            </a>
+            <a
+              href="#contact"
+              className="w-full sm:w-auto border border-blue-600 text-blue-600 px-8 py-4 rounded-full font-medium transition-all duration-300 hover:bg-blue-600 hover:text-white text-center"
+            >
+              Contact Me
+            </a>
+          </div>
 
           {/* Social Icons */}
           <div className="flex mt-8 space-x-4 justify-center md:justify-start">
